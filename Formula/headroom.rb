@@ -1,9 +1,9 @@
 class Headroom < Formula
   desc "Live quota, resets and pace states for every AI subscription and account"
   homepage "https://github.com/Apertur3/headroom"
-  url "https://registry.npmjs.org/headroomd/-/headroomd-0.2.23.tgz"
-  version "0.2.23"
-  sha256 "bb5a0ba0720ebaa4a7465cd7ca0793f60381f62659ac7ce977e05396f9b7ca8e"
+  url "https://registry.npmjs.org/headroomd/-/headroomd-0.2.24.tgz"
+  version "0.2.24"
+  sha256 "b4cca439ced47695adf277be157d1534580dfaa91b98f3752974b578e9c1104b"
   license "MIT"
 
   depends_on "node"
